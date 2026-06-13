@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<body>
+<iframe id="preview" src="http://localhost:5000/preview"></iframe>
+
+<iframe sandbox="allow-scripts" srcdoc="
+<script>
+setTimeout(() => {
+  parent.frames[0].postMessage('&quot;HELLO&quot;', '*')
+}, 1000)
+<\/script>
+"></iframe>
+</body>
+</html>
